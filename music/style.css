@@ -1,0 +1,269 @@
+/* Reset and Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+}
+
+/* Header Styles */
+header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+header h1 {
+    color: #ff6b6b;
+    font-size: 2.5rem;
+    font-weight: 700;
+    text-shadow: 0 0 20px rgba(255, 107, 107, 0.5);
+    letter-spacing: 2px;
+}
+
+/* Main Content */
+main {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+}
+
+/* Music Player Card */
+.player-card {
+    background: linear-gradient(145deg, #2d2d44 0%, #1f1f2e 100%);
+    border-radius: 25px;
+    padding: 35px;
+    box-shadow: 0 15px 50px rgba(0, 0, 0, 0.5);
+    max-width: 380px;
+    width: 100%;
+    text-align: center;
+    border: 1px solid rgba(255, 107, 107, 0.2);
+}
+
+/* Song Information */
+.song-info {
+    margin-bottom: 20px;
+}
+
+.song-title {
+    font-size: 2rem;
+    color: #ff6b6b;
+    margin-bottom: 6px;
+    font-weight: 700;
+    text-shadow: 0 0 10px rgba(255, 107, 107, 0.3);
+}
+
+.artist-name {
+    font-size: 1rem;
+    color: #4ecdc4;
+    font-weight: 500;
+}
+
+/* Album Art Section */
+.album-art {
+    margin-bottom: 20px;
+}
+
+.album-art img {
+    width: 100%;
+    max-width: 250px;
+    height: 250px;
+    border-radius: 20px;
+    object-fit: cover;
+    box-shadow: 0 10px 30px rgba(255, 107, 107, 0.3);
+    border: 3px solid rgba(255, 107, 107, 0.3);
+}
+
+.album-art figcaption {
+    margin-top: 10px;
+    color: #95a5a6;
+    font-size: 0.85rem;
+    font-style: italic;
+}
+
+/* Progress Bar Section */
+.progress-section {
+    margin-bottom: 25px;
+}
+
+.progress-bar {
+    width: 100%;
+    height: 8px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 10px;
+    overflow: hidden;
+    margin-bottom: 8px;
+}
+
+.progress-fill {
+    width: 52%;
+    height: 100%;
+    background: linear-gradient(90deg, #ff6b6b 0%, #4ecdc4 100%);
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(255, 107, 107, 0.5);
+}
+
+.time-info {
+    display: flex;
+    justify-content: space-between;
+}
+
+.time-current,
+.time-total {
+    font-size: 0.85rem;
+    color: #95a5a6;
+}
+
+/* Player Controls */
+.controls {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.control-btn {
+    background: rgba(255, 255, 255, 0.1);
+    border: 2px solid rgba(255, 107, 107, 0.3);
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;
+}
+
+.control-btn .icon {
+    font-size: 1.2rem;
+}
+
+/* Play Button - Larger */
+.play-btn {
+    width: 65px;
+    height: 65px;
+    background: linear-gradient(135deg, #ff6b6b 0%, #ee5a6f 100%);
+    border: none;
+}
+
+.play-btn .icon {
+    color: white;
+    font-size: 1.5rem;
+}
+
+/* Shuffle and Repeat Buttons */
+.shuffle-btn,
+.repeat-btn {
+    width: 45px;
+    height: 45px;
+}
+
+.shuffle-btn .icon,
+.repeat-btn .icon {
+    font-size: 1rem;
+}
+
+/* Hover Effects */
+.control-btn:hover {
+    transform: scale(1.1);
+    background: rgba(255, 107, 107, 0.2);
+    box-shadow: 0 5px 20px rgba(255, 107, 107, 0.3);
+}
+
+.play-btn:hover {
+    box-shadow: 0 8px 25px rgba(255, 107, 107, 0.5);
+    transform: scale(1.15);
+}
+
+/* Active State */
+.control-btn:active {
+    transform: scale(0.95);
+}
+
+/* Volume Section */
+.volume-section {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding-top: 15px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.volume-icon {
+    font-size: 1.2rem;
+}
+
+.volume-bar {
+    flex: 1;
+    height: 6px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.volume-fill {
+    width: 70%;
+    height: 100%;
+    background: linear-gradient(90deg, #4ecdc4 0%, #44a3a0 100%);
+    border-radius: 10px;
+}
+
+/* Footer Styles */
+footer {
+    margin-top: 30px;
+    text-align: center;
+}
+
+footer p {
+    color: #95a5a6;
+    font-size: 0.9rem;
+    font-weight: 400;
+}
+
+/* Responsive Design */
+@media (max-width: 480px) {
+    header h1 {
+        font-size: 2rem;
+    }
+
+    .player-card {
+        padding: 25px 20px;
+    }
+
+    .album-art img {
+        max-width: 220px;
+        height: 220px;
+    }
+
+    .song-title {
+        font-size: 1.6rem;
+    }
+
+    .control-btn {
+        width: 45px;
+        height: 45px;
+    }
+
+    .play-btn {
+        width: 60px;
+        height: 60px;
+    }
+
+    .shuffle-btn,
+    .repeat-btn {
+        width: 40px;
+        height: 40px;
+    }
+}
